@@ -80,7 +80,7 @@ namespace Reign.Core.Audio
 
                 // If the entry is null default the volume to 1.0f.
 
-                source.volume = entry != null ? 1.0f : entry.volume;
+                source.volume = entry == null ? 1.0f : entry.volume;
             }
             else
             {
@@ -91,7 +91,7 @@ namespace Reign.Core.Audio
             if (!pitch.HasValue)
             {
                 // Same logic applies.
-                source.pitch = entry != null ? 1.0f : entry.pitch;
+                source.pitch = entry == null ? 1.0f : entry.pitch;
             }
             else
             {
